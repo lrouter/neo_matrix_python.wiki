@@ -55,7 +55,7 @@ neo硬件系统支持下列几个LED，用户可以使用Led类来创建。它�
 
     `led_upload = ma.Led('led_upload')`
 
-字符串'led_upload'，为所要创建的led名字。
+  字符串'led_upload'，为所要创建的led名字。
 
 * 点亮该Led。例如点亮该上传用的Led：
 
