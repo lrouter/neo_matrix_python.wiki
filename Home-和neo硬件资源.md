@@ -11,7 +11,7 @@ Welcome to the neo_matrix_python wiki!
 | led wifi link     | simple link wifi连接指示灯                     |
 | led wifi ready    | simple link wifi正常工作指示灯                 |
 
-** Button **
+**Button**
 
 | button name       |    用途                                       |
 |-------------------|-----------------------------------------------|
@@ -20,9 +20,9 @@ Welcome to the neo_matrix_python wiki!
 | button wifi config| simple link wifi设置wifi名称和密码按键          |
 | button wifi reset | simple link wifi恢复出厂设置按键               |
 
-** ADXL34X陀螺仪 **
-** 喇叭 **
-** Simple link wifi **
+**ADXL34X陀螺仪**
+**喇叭**
+**Simple link wifi**
 
 
 ## 库的使用说明
