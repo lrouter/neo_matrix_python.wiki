@@ -21,7 +21,9 @@ Welcome to the neo_matrix_python wiki!
 | button wifi reset | simple link wifi恢复出厂设置按键               |
 
 **ADXL34X陀螺仪**
+
 **喇叭**
+
 **Simple link wifi**
 
 
